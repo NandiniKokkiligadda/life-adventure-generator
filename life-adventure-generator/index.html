@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Life Adventure Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Life Adventure Generator</h1>
+    <p class="stats"><span id="points">0</span> points · <span id="count">0</span> completed</p>
+
+    <div class="filters">
+      <label>Category <select id="category"><option value="all">All</option></select></label>
+      <label>Difficulty
+        <select id="level">
+          <option value="all">All</option>
+          <option value="1">Easy</option>
+          <option value="2">Medium</option>
+          <option value="3">Bold</option>
+        </select>
+      </label>
+    </div>
+
+    <section class="card" aria-live="polite">
+      <p id="meta">Ready?</p>
+      <h2 id="challenge">Press the button to get your first adventure.</h2>
+    </section>
+
+    <div class="buttons">
+      <button id="generate">New adventure</button>
+      <button id="done" disabled>I did it</button>
+    </div>
+
+    <h3>Completed</h3>
+    <ul id="history"></ul>
+    <button id="reset" class="link">Reset progress</button>
+  </main>
+  <script src="challenges.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
